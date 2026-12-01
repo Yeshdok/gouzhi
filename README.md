@@ -6,11 +6,9 @@
 
 | 我想做什么 | 从这里开始 |
 |---|---|
-| 第一次上传本项目 | [上传到 GitHub 与发布安装包](https://github.com/Yeshdok/gouzhi/blob/main/docs/publish.md) |
 | 在 GitHub 网页上直接看一次结果 | 打开 **Actions → 狗指回放与构建 → Run workflow**，完成后打开该次运行的 **Summary** |
 | 在浏览器里点选板块、查个股 | 打开 **Code → Codespaces**，按照下方步骤启动工作台 |
-| 在自己的 Agent 里使用 | [按平台安装狗指](https://github.com/Yeshdok/gouzhi/blob/main/references/install.md) |
-| 导入新交易日、更新行情或导出名单 | [命令与数据说明](https://github.com/Yeshdok/gouzhi/blob/main/references/commands.md) |
+| 在自己的 Agent 里使用 | 按平台安装狗指|
 
 ## 在 GitHub 看第一份结果
 
@@ -61,4 +59,3 @@ python3 scripts/verify_gouzhi.py
 python3 scripts/replay.py
 ```
 
-引擎、前端及 API 源码位于 [https://github.com/Yeshdok/gouzhi/blob/main/assets/runtime/app](https://github.com/Yeshdok/gouzhi/blob/main/gouzhi/assets/runtime/app)。固定回放位于 [assets/seed](https://github.com/Yeshdok/gouzhi/blob/main/gouzhi/assets/seed)。[tests](tests) 包含策略、历史样本、网页和 API 回归。新增 Skill 文件时同步更新 [打包清单](scripts/skill-files.txt)。构建结果位于 `dist/`，报告位于 `report/`。
