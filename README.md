@@ -6,11 +6,11 @@
 
 | 我想做什么 | 从这里开始 |
 |---|---|
-| 第一次上传本项目 | [上传到 GitHub 与发布安装包](docs/publish.md) |
+| 第一次上传本项目 | [上传到 GitHub 与发布安装包](.github/gouzhi/docs/publish.md) |
 | 在 GitHub 网页上直接看一次结果 | 打开 **Actions → 狗指回放与构建 → Run workflow**，完成后打开该次运行的 **Summary** |
 | 在浏览器里点选板块、查个股 | 打开 **Code → Codespaces**，按照下方步骤启动工作台 |
-| 在自己的 Agent 里使用 | [按平台安装狗指](.github/skills/gouzhi/references/install.md) |
-| 导入新交易日、更新行情或导出名单 | [命令与数据说明](.github/skills/gouzhi/references/commands.md) |
+| 在自己的 Agent 里使用 | [按平台安装狗指](.github/gouzhi/references/install.md) |
+| 导入新交易日、更新行情或导出名单 | [命令与数据说明](.github/gouzhi/references/commands.md) |
 
 ## 在 GitHub 看第一份结果
 
@@ -42,7 +42,7 @@ python3 .github/skills/gouzhi/scripts/gouzhi.py serve --port 8801
 python3 .github/skills/gouzhi/scripts/install.py --platform codex --project "/目标项目"
 ```
 
-安装后重新打开 Agent 会话，可直接说「用狗指回放样例日，对比 09:30 主板和创业板的覆盖数，再列出 14:00 入选股票」。安装器支持 Codex、Claude Code、GitHub Copilot、Gemini CLI 和 OpenClaw 的项目目录。在线更新需要宿主允许执行 Python 并访问行情服务。[平台安装与运行条件](.github/skills/gouzhi/references/install.md)
+安装后重新打开 Agent 会话，可直接说「用狗指回放样例日，对比 09:30 主板和创业板的覆盖数，再列出 14:00 入选股票」。安装器支持 Codex、Claude Code、GitHub Copilot、Gemini CLI 和 OpenClaw 的项目目录。在线更新需要宿主允许执行 Python 并访问行情服务。[平台安装与运行条件](.github/gouzhi/references/install.md)
 
 ## 数据与策略
 
@@ -61,4 +61,4 @@ python3 scripts/verify_gouzhi.py
 python3 scripts/replay.py
 ```
 
-引擎、前端及 API 源码位于 [.github/skills/gouzhi/assets/runtime/app](.github/skills/gouzhi/assets/runtime/app)。固定回放位于 [assets/seed](.github/skills/gouzhi/assets/seed)。[tests](tests) 包含策略、历史样本、网页和 API 回归。新增 Skill 文件时同步更新 [打包清单](scripts/skill-files.txt)。构建结果位于 `dist/`，报告位于 `report/`。
+引擎、前端及 API 源码位于 [.github/gouzhi/assets/runtime/app](.github/gouzhi/assets/runtime/app)。固定回放位于 [assets/seed](.github/gouzhi/assets/seed)。[tests](tests) 包含策略、历史样本、网页和 API 回归。新增 Skill 文件时同步更新 [打包清单](scripts/skill-files.txt)。构建结果位于 `dist/`，报告位于 `report/`。
