@@ -1,6 +1,8 @@
 # 狗指 · A 股竞价与盘中研究工作台
 
 从集合竞价到收盘复核，狗指（晨选台）把同一套选股规则提供给网页、命令行和 Agent Skill。沪深主板、创业板各有独立页签、候选池和排名。使用随包样例无需行情 Key、模型 Key 或第三方 Python 包。
+<img width="2986" height="1492" alt="0c37a18d1f61355816964b4dc096aba1" src="https://github.com/user-attachments/assets/196c245f-5831-41ef-ac7c-2713e6805d2a" />
+
 
 | 我想做什么 | 从这里开始 |
 |---|---|
