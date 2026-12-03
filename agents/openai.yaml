@@ -1,0 +1,4 @@
+interface:
+  display_name: "狗指"
+  short_description: "运行晨选台，查询A股集合竞价、主板和创业板分钟名单与收盘回放"
+  default_prompt: "用 $gouzhi 展示可用交易日，回放主板和创业板的开盘名单。"
